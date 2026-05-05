@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+.npm/
+
+# Build and test output
+dist/
+build/
+coverage/
+.vite/
+*.tsbuildinfo
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Local RAG corpus and generated indexes
+sources/*
+!sources/.gitkeep
+!sources/README.md
+data/*.json
+data/*.jsonl
+!data/.gitkeep
+!data/README.md
+
+# Local tooling output
+.playwright-mcp/
+playwright-report/
+test-results/
+
+# Logs and diagnostics
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+responsive-*.md
+responsive-*.png
+simplicum-*.md
+simplicum-*.png
+/*.png
+!public/*.png
+!public/screenshots/
+!public/screenshots/*.png
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+.docs/
+.sources/*

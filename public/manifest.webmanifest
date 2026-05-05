@@ -1,0 +1,19 @@
+{
+  "name": "Simplicum",
+  "short_name": "Simplicum",
+  "description": "Bilingual botanical grimoire with augmented search across PDF sources.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#25170d",
+  "background_color": "#efe4c7",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

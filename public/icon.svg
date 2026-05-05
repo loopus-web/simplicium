@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Simplicum">
+  <rect width="512" height="512" rx="96" fill="#25170d"/>
+  <path d="M256 112v288" fill="none" stroke="#d8c178" stroke-width="24" stroke-linecap="round"/>
+  <path d="M256 220c72-88 148-78 184-42-28 74-106 102-184 42Z" fill="#9bad64"/>
+  <path d="M256 280c-72-88-148-78-184-42 28 74 106 102 184 42Z" fill="#6f8b52"/>
+  <path d="M256 164c42-54 92-54 120-30-20 48-70 66-120 30Z" fill="#d8c178"/>
+  <circle cx="256" cy="400" r="24" fill="#854753"/>
+</svg>
+
